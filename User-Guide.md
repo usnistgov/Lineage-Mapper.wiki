@@ -54,7 +54,7 @@ To launch the *Lineage Mapper* plugin:
 
 The Cell Tracker expects a segmented image sequence (an Image Stack within ImageJ <http://rsbweb.nih.main.java.gov/ij/docs/guide/146-8.html>). Segmented images (or labeled mask images) are images where the regions of interest are labeled from 1 to maximum number of objects per image. The object numbering does not need to reflect any organization of the objects. The labeled regions of interest in the segmented images all consist of pixels that have the value of the object label. For example, every pixel in the object labeled 5 has a pixel value of 5. Background pixels have the value 0. 
 
-**Lineage Mapper does not automatically label the input images because that would undo any previous segmentation of touching objects. **
+**Lineage Mapper does not automatically label the input images because that would undo any previous segmentation of touching objects.**
 
 The image sequence can be loaded into Fiji in any number of ways. For a full listing see the documentation at:
 
