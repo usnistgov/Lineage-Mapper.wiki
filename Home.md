@@ -7,5 +7,5 @@ We developed an open source, highly accurate, overlap-based cell tracking system
 # Quick Navigation
 
 #### - [About Lineage Mapper](https://isg.nist.gov/deepzoomweb/resources/csmet/pages/cell_tracking/cell_tracking.html)
-#### - [Install Guide](https://github.com/NIST-ISG/Lineage-Mapper/wiki/Install-Guide)
-#### - [User Guide](https://github.com/NIST-ISG/Lineage-Mapper/wiki/User-Guide)
+#### - [Install Guide](https://github.com/USNISTGOV/Lineage-Mapper/wiki/Install-Guide)
+#### - [User Guide](https://github.com/USNISTGOV/Lineage-Mapper/wiki/User-Guide)
